@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "name": "sudhanshu singh",
+      "age": "269090",
+      "email": "sudhanshusingh15may@gmail.com",
+      "id": "f18d"
+    },
+    {
+      "name": "shiva",
+      "age": "8",
+      "email": "shiv@eamil.com",
+      "id": "01f7"
+    },
+    {
+      "id": "68ca",
+      "name": "shiva",
+      "age": "infinite",
+      "email": "mahadev"
+    },
+    {
+      "id": "3154",
+      "name": "shiva",
+      "age": "infinite",
+      "email": "mahadev"
+    },
+    {
+      "id": "7b48",
+      "name": "shiva",
+      "age": "infinite",
+      "email": "mahadev"
+    },
+    {
+      "id": "5ac9",
+      "name": "guduud",
+      "age": "33",
+      "email": "gudu@.com"
+    },
+    {
+      "id": "8593",
+      "name": "guduud",
+      "age": "330",
+      "email": "gudu@.com"
+    },
+    {
+      "id": "87d0",
+      "name": "guduud",
+      "age": "330",
+      "email": "gudu@.com"
+    },
+    {
+      "id": "7d41",
+      "name": "g",
+      "age": "90",
+      "email": "g"
+    },
+    {
+      "id": "8b91",
+      "name": "g",
+      "age": "90",
+      "email": "g"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
